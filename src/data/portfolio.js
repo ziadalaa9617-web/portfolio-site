@@ -12,8 +12,6 @@ export const site = {
     title: 'Ziad Alaa — Freelance Web Developer in Cairo',
     description: 'Ziad Alaa builds fast websites for clinics, restaurants, gyms, real estate businesses and online stores that want more bookings and customers.',
     icon: '/src/assets/favicon.svg',
-    image: '/src/assets/willow-dental.jpg',
-    imageAlt: 'Willow Dental Studio website preview',
   },
   navigation: [
     { label: 'Work', href: '#work' }, { label: 'Services', href: '#services' },
