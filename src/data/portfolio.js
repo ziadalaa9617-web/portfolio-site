@@ -1,0 +1,115 @@
+const live = 'https://example.com';
+
+export const site = {
+  name: 'Ziad Alaa',
+  monogram: 'ZA.',
+  location: 'Cairo, Egypt',
+  role: 'Freelance web developer',
+  email: 'ziadalaa9617@gmail.com',
+  whatsapp: '20XXXXXXXXXX',
+  whatsappBase: 'https://wa.me/',
+  seo: {
+    title: 'Ziad Alaa — Freelance Web Developer in Cairo',
+    description: 'Ziad Alaa builds fast websites for clinics, restaurants, gyms, real estate businesses and online stores that want more bookings and customers.',
+    icon: '/src/assets/favicon.svg',
+    image: '/src/assets/willow-dental.jpg',
+    imageAlt: 'Willow Dental Studio website preview',
+  },
+  navigation: [
+    { label: 'Work', href: '#work' }, { label: 'Services', href: '#services' },
+    { label: 'About', href: '#about' },
+  ],
+  links: { home: '#top', main: '#main', work: '#work', contact: '#contact' },
+  labels: {
+    skip: 'Skip to content', nav: 'Main navigation', open: 'Menu', close: 'Close',
+    contact: 'Let’s talk', work: 'View work', whatsapp: 'WhatsApp me', live: 'View live',
+    view: 'View', filter: 'Filter projects by category', pause: 'Pause industries',
+    play: 'Play industries', back: 'Back to top', empty: 'No education projects in this selection.',
+  },
+  hero: {
+    primaryProject: 'willow-dental',
+    secondaryProject: 'kairo-wear',
+    status: 'Available for new projects',
+    headline: ['Good-looking', 'websites.', 'More bookings.'],
+    intro: 'I build fast websites that help businesses get more bookings and customers.',
+    preview: 'Preview the Willow Dental Studio project',
+  },
+  industries: ['Clinics', 'Restaurants', 'Fitness', 'Real Estate', 'E-commerce', 'Education'],
+  work: {
+    marker: '01 / Portfolio',
+    title: 'Selected work',
+    intro: 'Seven websites built around what customers need to do next.',
+    filters: ['All', 'Healthcare', 'Food', 'Fitness', 'Real Estate', 'Photography', 'E-commerce', 'Education'],
+    projects: [
+      { id: 'willow-dental', name: 'Willow Dental Studio', category: 'Healthcare', summary: 'Helps patients find the right treatment and request an appointment.', tech: ['React', 'Vite'], image: 'willow-dental.jpg', alt: 'Willow Dental Studio homepage with a treatment room and appointment button', href: live },
+      { id: 'roast-and-co', name: 'Roast & Co', category: 'Food', summary: 'Gets café visitors from the menu to opening hours and directions.', tech: ['React', 'CSS'], image: 'roast-and-co.jpg', alt: 'Roast & Co café homepage with coffee photography', href: live },
+      { id: 'forge-fitness', name: 'Forge Fitness', category: 'Fitness', summary: 'Turns interest in personal training into coaching enquiries.', tech: ['React', 'Vite'], image: 'forge-fitness.jpg', alt: 'Forge Fitness coaching homepage with gym photography', href: live },
+      { id: 'nile-crest', name: 'Nile Crest Properties', category: 'Real Estate', summary: 'Gives buyers a quick route from a listing to a viewing request.', tech: ['React', 'CSS'], image: 'nile-crest.jpg', alt: 'Nile Crest Properties homepage featuring a contemporary home', href: live },
+      { id: 'layla-hassan', name: 'Layla Hassan Photography', category: 'Photography', summary: 'Lets clients browse the portfolio and enquire about a shoot.', tech: ['React', 'Vite'], image: 'layla-hassan.jpg', alt: 'Layla Hassan Photography homepage with an editorial photo feature', href: live },
+      { id: 'kairo-wear', name: 'Kairo Wear', category: 'E-commerce', summary: 'Lets shoppers browse streetwear and place an order on WhatsApp.', tech: ['React', 'WhatsApp'], image: 'kairo-wear.jpg', alt: 'Kairo Wear streetwear storefront with a shopping call to action', href: live },
+      { id: 'lumina-skin', name: 'Lumina Skin Clinic', category: 'Healthcare', summary: 'Makes treatment information and booking available in Arabic and English.', tech: ['React', 'i18n', 'RTL'], image: 'lumina-skin.jpg', alt: 'Lumina Skin Clinic homepage with a language selector and booking button', href: live },
+    ],
+  },
+  services: {
+    marker: '02 / Services',
+    title: 'Website services',
+    intro: 'Launch a business website, add booking or ordering, or get support for the site you already have.',
+    quoteLabel: 'Request a quote',
+    items: [
+      {
+        name: 'Business website',
+        icon: 'browser',
+        features: ['Website design and development', 'Responsive pages for phones and desktops', 'Contact forms and basic search setup'],
+        quote: 'Hi Ziad, I’d like a quote for a business website. Can we discuss what my website needs?',
+      },
+      {
+        name: 'Website with online booking or ordering',
+        icon: 'calendar',
+        features: ['Website design and development', 'Booking calendar or online ordering integration', 'Confirmation setup and a handover walkthrough'],
+        quote: 'Hi Ziad, I’d like a quote for a website with online booking or ordering. Can we discuss the best setup for my business?',
+      },
+      {
+        name: 'Ongoing care and support',
+        icon: 'support',
+        features: ['Content and site updates', 'Performance and maintenance checks', 'Help with website issues'],
+        quote: 'Hi Ziad, I’d like a quote for ongoing care and support for my website. Can we discuss what’s included?',
+      },
+    ],
+  },
+  process: {
+    marker: '03 / Process', title: 'From brief to launch',
+    steps: [
+      { name: 'Discover', description: 'We define who the site is for and what you want visitors to do.' },
+      { name: 'Design', description: 'I shape the pages around your brand and share them for feedback.' },
+      { name: 'Build', description: 'I develop the site and test it on phones, tablets and desktops.' },
+      { name: 'Launch and Support', description: 'I help you launch and show you how to keep the site up to date.' },
+    ],
+  },
+  about: {
+    marker: '04 / About', title: 'Hi, I’m Ziad.',
+    bio: 'I’m a freelance web developer in Cairo. I like working directly with business owners and making the decision to book, order or get in touch feel obvious.',
+    image: 'ziad-portrait-placeholder.jpg', alt: 'Illustrative portrait for the about section',
+    facts: [
+      { label: 'Based in', value: 'Cairo, Egypt' },
+      { label: 'Work with', value: 'Small businesses' },
+      { label: 'Build with', value: 'React and Vite' },
+    ],
+  },
+  contact: {
+    marker: '05 / Contact', title: 'Let’s build your website.',
+    intro: 'Tell me a little about your business and what you’d like the site to do.',
+    name: 'Your name', message: 'What are you planning?', submit: 'Open in WhatsApp',
+    draft: (name, message) => `Hi Ziad, I’m ${name}.\n\n${message}`,
+  },
+  footer: { credits: 'Photography via Pexels', creditsHref: 'https://www.pexels.com/' },
+};
+
+export const screenshotCopy = {
+  'willow-dental': ['willow', 'WILLOW DENTAL STUDIO', 'A better reason\nto smile.', 'Book an appointment', 'TREATMENTS     THE STUDIO     CONTACT'],
+  'roast-and-co': ['roast', 'ROAST & CO.', 'Coffee worth\nstaying for.', 'See the menu', 'COFFEE     MENU     FIND US'],
+  'forge-fitness': ['forge', 'FORGE FITNESS', 'GET STRONGER.\nSTAY STRONG.', 'Start coaching', 'COACHING     ABOUT     APPLY'],
+  'nile-crest': ['nile', 'NILE CREST PROPERTIES', 'Find a place\nto call home.', 'Browse properties', 'BUY     RENT     CONTACT'],
+  'layla-hassan': ['layla', 'LAYLA HASSAN', 'Life in\nstill frames.', 'See the portfolio', 'PORTFOLIO     ABOUT     INQUIRE'],
+  'kairo-wear': ['kairo', 'KAIRO WEAR', 'MADE FOR\nTHE STREET.', 'Shop the drop', 'NEW DROP     SHOP     BAG'],
+  'lumina-skin': ['lumina', 'LUMINA SKIN CLINIC', 'Skin care,\nmade personal.', 'Book a visit', 'TREATMENTS     ABOUT     AR / EN'],
+};
