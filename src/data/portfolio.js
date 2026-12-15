@@ -6,7 +6,7 @@ export const site = {
   location: 'Cairo, Egypt',
   role: 'Freelance web developer',
   email: 'ziadalaa9617@gmail.com',
-  whatsapp: '20XXXXXXXXXX',
+  whatsapp: '201273639346',
   whatsappBase: 'https://wa.me/',
   seo: {
     title: 'Ziad Alaa — Freelance Web Developer in Cairo',
