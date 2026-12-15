@@ -39,7 +39,7 @@ export const site = {
     intro: 'Eight websites built around what customers need to do next.',
     filters: ['All', 'Healthcare', 'Food', 'Fitness', 'Real Estate', 'Photography', 'E-commerce', 'Education'],
     projects: [
-      { id: 'willow-dental', name: 'Willow Dental Studio', category: 'Healthcare', summary: 'Helps patients find the right treatment and request an appointment.', tech: ['React', 'Vite'], image: 'willow-dental.jpg', alt: 'Willow Dental Studio homepage with a treatment room and appointment button', href: live },
+      { id: 'willow-dental', name: 'Willow Dental Studio', category: 'Healthcare', summary: 'Helps patients find the right treatment and request an appointment.', tech: ['React', 'Vite'], image: 'willow-dental.jpg', alt: 'Willow Dental Studio homepage with a treatment room and appointment button', href: 'https://dental-clinic-five-alpha.vercel.app/'},
       { id: 'roast-and-co', name: 'Roast & Co', category: 'Food', summary: 'Gets café visitors from the menu to opening hours and directions.', tech: ['React', 'CSS'], image: 'roast-and-co.jpg', alt: 'Roast & Co café homepage with coffee photography', href: live },
       { id: 'forge-fitness', name: 'Forge Fitness', category: 'Fitness', summary: 'Turns interest in personal training into coaching enquiries.', tech: ['React', 'Vite'], image: 'forge-fitness.jpg', alt: 'Forge Fitness coaching homepage with gym photography', href: 'https://coach-site-ruddy.vercel.app' },
       { id: 'nile-crest', name: 'Nile Crest Properties', category: 'Real Estate', summary: 'Gives buyers a quick route from a listing to a viewing request.', tech: ['React', 'CSS'], image: 'nile-crest.jpg', alt: 'Nile Crest Properties homepage featuring a contemporary home', href: live },
