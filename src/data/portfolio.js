@@ -36,16 +36,17 @@ export const site = {
   work: {
     marker: '01 / Portfolio',
     title: 'Selected work',
-    intro: 'Seven websites built around what customers need to do next.',
+    intro: 'Eight websites built around what customers need to do next.',
     filters: ['All', 'Healthcare', 'Food', 'Fitness', 'Real Estate', 'Photography', 'E-commerce', 'Education'],
     projects: [
       { id: 'willow-dental', name: 'Willow Dental Studio', category: 'Healthcare', summary: 'Helps patients find the right treatment and request an appointment.', tech: ['React', 'Vite'], image: 'willow-dental.jpg', alt: 'Willow Dental Studio homepage with a treatment room and appointment button', href: live },
       { id: 'roast-and-co', name: 'Roast & Co', category: 'Food', summary: 'Gets café visitors from the menu to opening hours and directions.', tech: ['React', 'CSS'], image: 'roast-and-co.jpg', alt: 'Roast & Co café homepage with coffee photography', href: live },
-      { id: 'forge-fitness', name: 'Forge Fitness', category: 'Fitness', summary: 'Turns interest in personal training into coaching enquiries.', tech: ['React', 'Vite'], image: 'forge-fitness.jpg', alt: 'Forge Fitness coaching homepage with gym photography', href: live },
+      { id: 'forge-fitness', name: 'Forge Fitness', category: 'Fitness', summary: 'Turns interest in personal training into coaching enquiries.', tech: ['React', 'Vite'], image: 'forge-fitness.jpg', alt: 'Forge Fitness coaching homepage with gym photography', href: 'https://coach-site-ruddy.vercel.app' },
       { id: 'nile-crest', name: 'Nile Crest Properties', category: 'Real Estate', summary: 'Gives buyers a quick route from a listing to a viewing request.', tech: ['React', 'CSS'], image: 'nile-crest.jpg', alt: 'Nile Crest Properties homepage featuring a contemporary home', href: live },
       { id: 'layla-hassan', name: 'Layla Hassan Photography', category: 'Photography', summary: 'Lets clients browse the portfolio and enquire about a shoot.', tech: ['React', 'Vite'], image: 'layla-hassan.jpg', alt: 'Layla Hassan Photography homepage with an editorial photo feature', href: live },
-      { id: 'kairo-wear', name: 'Kairo Wear', category: 'E-commerce', summary: 'Lets shoppers browse streetwear and place an order on WhatsApp.', tech: ['React', 'WhatsApp'], image: 'kairo-wear.jpg', alt: 'Kairo Wear streetwear storefront with a shopping call to action', href: live },
-      { id: 'lumina-skin', name: 'Lumina Skin Clinic', category: 'Healthcare', summary: 'Makes treatment information and booking available in Arabic and English.', tech: ['React', 'i18n', 'RTL'], image: 'lumina-skin.jpg', alt: 'Lumina Skin Clinic homepage with a language selector and booking button', href: live },
+      { id: 'kairo-wear', name: 'Kairo Wear', category: 'E-commerce', summary: 'Lets shoppers browse streetwear and place an order on WhatsApp.', tech: ['React', 'WhatsApp'], image: 'kairo-wear.jpg', alt: 'Kairo Wear streetwear storefront with a shopping call to action', href: 'https://kairo-wear-store.vercel.app' },
+      { id: 'lumina-skin', name: 'Lumina Skin Clinic', category: 'Healthcare', summary: 'Makes treatment information and booking available in Arabic and English.', tech: ['React', 'i18n', 'RTL'], image: 'lumina-skin.jpg', alt: 'Lumina Skin Clinic homepage with a language selector and booking button', href: 'https://lumina-skin-clinic-eta.vercel.app' },
+      { id: 'horizon-school', name: 'Horizon Language School', category: 'Education', summary: 'Helps parents compare programs and start an application in Arabic or English.', tech: ['React', 'i18n', 'RTL'], image: 'horizon-school.jpg', alt: 'Horizon Language School homepage with programs and an application button', href: 'https://school-site-pi-snowy.vercel.app' },
     ],
   },
   services: {
