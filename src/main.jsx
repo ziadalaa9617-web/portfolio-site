@@ -132,7 +132,7 @@ function Project({ project, index }) {
       <span className="project-number" aria-hidden="true">{number(index)}</span>
       <span className="tag industry-tag">{project.category}</span>
     </div>
-    <a className="project-image" href={project.href} target="_blank" rel="noreferrer" aria-label={`${labels.live} — ${project.name}`}>
+    <a className="project-image" href={project.href} target="_blank" rel="noopener noreferrer" aria-label={`${labels.live} — ${project.name} (opens in a new tab)`}>
       <img src={imageUrl(project.image)} alt={project.alt} width="1120" height="720" loading="lazy" decoding="async" />
     </a>
     <div className="project-details">
@@ -140,7 +140,7 @@ function Project({ project, index }) {
         <h3>{project.name}</h3><p>{project.summary}</p>
         <ul className="tech-tags">{project.tech.map((tech) => <li className="tag" key={tech}>{tech}</li>)}</ul>
       </div>
-      <a className="text-link live-link" href={project.href} target="_blank" rel="noreferrer" aria-label={`${labels.live} — ${project.name}`}>{labels.live} <Icon /></a>
+      <a className="text-link live-link" href={project.href} target="_blank" rel="noopener noreferrer" aria-label={`${labels.live} — ${project.name} (opens in a new tab)`}>{labels.live} <Icon /></a>
     </div>
   </article>;
 }
